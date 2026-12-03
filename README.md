@@ -9,6 +9,11 @@
 
 </div>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nosmow/nosmow/output/contribution-animation-dark.svg">
+  <img alt="Animated contribution graph: a snake eating nosmow's GitHub contributions" src="https://raw.githubusercontent.com/nosmow/nosmow/output/contribution-animation.svg" width="100%">
+</picture>
+
 ## About me
 
 - ⭐ Self-taught.
